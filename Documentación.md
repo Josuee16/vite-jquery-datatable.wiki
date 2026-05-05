@@ -14,4 +14,16 @@
 
 
 ## Levantar con Docker CouchDB desde el terminal
+### Versión de Docker:
+
+<img width="465" height="93" alt="image" src="https://github.com/user-attachments/assets/7c583b32-952c-4fca-8ad4-141aeca68258" />
+
+### Levantar CouchDB
+
+
+<img width="1902" height="1021" alt="image" src="https://github.com/user-attachments/assets/78b0775f-f5da-4eae-9c6c-c6ddc5e3739a" />
+
+<img width="1066" height="606" alt="image" src="https://github.com/user-attachments/assets/452014c6-4951-4685-9b40-dfbe3cc7df82" />
+
+
 
